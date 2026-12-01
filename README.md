@@ -184,7 +184,7 @@ cd online-retail-analytics
 ### 3. Install Dependencies
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn plotly streamlit openpyxl
+pip install -r requirements.txt
 ```
 
 ### 4. Run the Streamlit Dashboard
