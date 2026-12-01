@@ -96,6 +96,50 @@ The dashboard includes six main sections:
 - **Customer Segmentation** – Presents customer segments and their characteristics.
 - **Business Insights** – Highlights important findings and potential business strategies.
 
+## 📸 Dashboard Screenshots
+
+### 1. Sales Overview
+Displays overall sales performance through key business metrics and visualisations.
+
+![Sales Overview](screenshots/SalesOverview.png)
+
+### 2. Sales Trends
+Explores sales performance over time and identifies trends in retail transactions.
+
+![Sales Trends](screenshots/SalesTrends.png)
+
+### 3. Product Analysis
+Analyses product performance and identifies important purchasing patterns.
+
+![Product Analysis](screenshots/ProductAnalysis.png)
+
+### 4. Country Analysis
+Examines country-wise sales performance and geographical distribution of transactions.
+
+![Country Analysis](screenshots/CountryAnalysis.png)
+
+### 5. Customer Segmentation
+Presents the four customer segments identified using RFM analysis and K-Means clustering.
+
+**Top Section**
+
+![Customer Segmentation Top](screenshots/CustomerSegmentationTop.png)
+
+**Bottom Section**
+
+![Customer Segmentation Bottom](screenshots/CustomerSegmentationBottom.png)
+
+### 6. Business Insights
+Highlights key findings and potential business opportunities discovered through the analysis.
+
+**Top Section**
+
+![Business Insights Top](screenshots/BusinessInsightsTop.png)
+
+**Bottom Section**
+
+![Business Insights Bottom](screenshots/BusinessInsightsBottom.png)
+
 ## 👥 Customer Segments
 
 The K-Means clustering model identifies four customer segments:
