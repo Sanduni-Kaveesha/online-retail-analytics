@@ -45,7 +45,8 @@ The dataset contains online retail transactions with the following attributes:
 - Scikit-learn
 - Plotly
 - Streamlit
-- Jupyter Notebook / PyCharm
+- OpenPyXL
+- PyCharm
 
 ## ⚙️ Project Workflow
 
@@ -63,7 +64,7 @@ The dataset contains online retail transactions with the following attributes:
 - Analysed overall sales performance.
 - Explored sales trends over time.
 - Identified top-performing products.
-- Examined sales distribution across countries.no pencil
+- Examined sales distribution across countries.
 - Investigated customer purchasing patterns.
 
 ### 3. RFM Analysis
@@ -79,9 +80,86 @@ Applied RFM analysis to evaluate customer behaviour:
 - Applied Yeo-Johnson transformation.
 - Standardised RFM features using StandardScaler.
 - Used K-Means clustering for customer segmentation.
-- Evaluated clustering performance using Silhouette Score, Davies-Bouldin Index, and Calinski-Harabasz Score.
+- Evaluated clustering performance using Silhouette Score, Davies-Bouldin Index, and Calinski-Harabasz Index.
 - Selected four customer clusters.
 
 ### 5. Interactive Dashboard
 
-Developed
+Developed an interactive dashboard using Streamlit and Plotly.
+
+The dashboard includes six main sections:
+
+- **Sales Overview** – Displays overall sales performance and key business metrics.
+- **Sales Trends** – Explores sales patterns over time.
+- **Product Analysis** – Identifies popular products and product performance.
+- **Country Analysis** – Analyses sales distribution across countries.
+- **Customer Segmentation** – Presents customer segments and their characteristics.
+- **Business Insights** – Highlights important findings and potential business strategies.
+
+## 👥 Customer Segments
+
+The K-Means clustering model identifies four customer segments:
+
+1. **High-Value Active Customers** – Customers who generate significant revenue and purchase frequently.
+2. **Regular Moderate-Value Customers** – Customers with consistent purchasing behaviour and moderate revenue contribution.
+3. **Recent Occasional Customers** – Customers who have purchased recently but have relatively low purchasing frequency.
+4. **At-Risk Low-Value Customers** – Customers who have not purchased recently and contribute relatively low revenue.
+
+## 📈 Model Evaluation
+
+The final K-Means clustering model uses four clusters.
+
+| Evaluation Metric | Score |
+|---|---:|
+| Silhouette Score | 0.3415 |
+| Davies-Bouldin Index | 1.0187 |
+| Calinski-Harabasz Index | 3626 |
+
+## 💡 Key Outcomes
+
+- Identified important retail sales patterns.
+- Analysed customer purchasing behaviour.
+- Developed meaningful customer segments using unsupervised machine learning.
+- Identified high-value customers and customers who may require retention strategies.
+- Created an interactive dashboard to support data-driven business decisions.
+
+## 🚀 How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Sanduni-Kaveesha/online-retail-analytics.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd online-retail-analytics
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn plotly streamlit openpyxl
+```
+
+### 4. Run the Streamlit Dashboard
+
+```bash
+streamlit run app.py
+```
+
+The dashboard will open in your web browser.
+
+## 👩‍💻 Author
+
+**Sanduni Kaveesha**
+
+BSc (Hons) in Information Technology  
+Sri Lanka Institute of Information Technology (SLIIT)
+
+**Project Type:** Data Science & Machine Learning
+
+---
+
+⭐ Thank you for exploring my Online Retail Analytics project!
