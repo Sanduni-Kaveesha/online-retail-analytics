@@ -1,0 +1,5 @@
+Dataset,Rows,Missing_Values,Duplicate_CustomerIDs
+Original RFM,4329,0,0
+Positive RFM,4317,0,0
+Zero/Negative RFM,12,0,0
+Final Segments,4317,0,0

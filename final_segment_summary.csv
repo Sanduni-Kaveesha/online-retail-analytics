@@ -1,0 +1,5 @@
+Cluster,Segment,Customer_Count,Average_Recency,Average_Frequency,Average_Monetary,Total_Revenue,Customer_Percentage,Revenue_Percentage
+0,At-Risk Low-Value Customers,1061,232.14,1.19,305.76,324411.84,24.58,3.91
+1,Regular Moderate-Value Customers,1239,84.52,3.53,1278.18,1583660.04,28.7,19.1
+2,High-Value Active Customers,1068,14.17,10.72,5640.34,6023886.59,24.74,72.65
+3,Recent Occasional Customers,949,36.56,1.42,379.13,359790.09,21.98,4.34
